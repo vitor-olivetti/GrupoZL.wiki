@@ -1,5 +1,5 @@
 ## Cuidador(a) de pets
 
-Nós pensamos em um sistema que permitisse diversas pessoas se cadastrarem em um app como um(a) cuidador(a) de pets, levando em conta a rotina agitada de muitos brasileiros atualmente, o nosso app tem como proposta oferecer um serviço de cuidado aos pets dessas pessoas, o que incluiria todos os cuidados com os determinados pets. Como alimentação, lazer, limpeza, entre outros cuidados que podem surgir...
+Planejamento de um sistema que permite diversas pessoas se cadastrarem em um app como um(a) cuidador(a) de pets, levando em conta a rotina agitada de muitos brasileiros atualmente, o nosso app tem como proposta oferecer um serviço de cuidado aos pets dessas pessoas, o que incluiria todos os cuidados com os determinados pets. Como alimentação, lazer, limpeza, entre outros cuidados que podem surgir, sendo feito o pagamento da diária, definida por um calculo do app, à pessoa contatada.
 
 O(A) cuidador(a) informa todos seus dados pessoais na hora do cadastramento, após finalizar, seu perfil ficará disponível na plataforma, o qual será indicado aos moradores da região que entrarem no app atrás do serviço. Essa pessoa terá uma nota referente aos trabalhos exigidos a ela, um campo onde teriam comentários a respeito de seu serviço, o que garantiria ao cliente mais segurança.
