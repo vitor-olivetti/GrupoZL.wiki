@@ -1,1 +1,3 @@
-Descrição dos integrantes nas outras páginas.
+# Descrição do projeto e dos integrantes nas respectivas páginas.
+
+
