@@ -11,4 +11,5 @@
 10. [Modelo de classes de projeto](https://github.com/vitor-olivetti/GrupoZL/wiki/10.-Modelo-de-classes-de-projeto) --
 10.1 [Diagrama de sequência (modelo de projeto)](https://github.com/vitor-olivetti/GrupoZL/wiki/10.1---Diagramas-de-sequ%C3%AAncia-(modelo-de-projeto))
 11. [Nível de classes](https://github.com/vitor-olivetti/GrupoZL/wiki/11.-N%C3%ADvel-de-classes)
+12. [Nível de componentes](https://github.com/vitor-olivetti/GrupoZL/wiki/12.-N%C3%ADvel-de-componentes)
 
